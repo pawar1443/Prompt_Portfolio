@@ -1,0 +1,1 @@
+iam posting a resume , review it and tell me whats wrong in it.
